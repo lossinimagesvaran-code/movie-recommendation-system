@@ -1,0 +1,9 @@
+# Ignore trained models
+models/*.pkl
+
+# Ignore large datasets if needed
+data/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
